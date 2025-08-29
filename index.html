@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id = "layoutDiv">
+            <h1> Shiny Hunt Tracker</h1>
+            <h2>Current Resets: </h2>
+            <h3 id="count-el">0</h3>
+            <button id="increment-btn" onclick="increment()">Increment</button>
+            <button id="save-btn" onclick="save()">Complete Hunt</button>
+            <p id="save-el">Previous Hunts: </p>
+            <button id  = "clear-btn" onclick="clearHunts()" >Clear Previous Hunts</button>
+            <script src="index.js">
+            </script>
+        </div>
+    </body>
+</html>
